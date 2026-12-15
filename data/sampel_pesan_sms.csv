@@ -1,0 +1,37 @@
+id,kode_label,teks_pesan
+1,SMS-NRM,Jadwal kuliah pemrograman jaringan hari selasa digeser ke jam sepuluh pagi di ruang lab dua
+2,SMS-NRM,Tolong kirimkan catatan rapat praktikum basis data kemarin lewat email kampus
+3,SMS-NRM,Pak ketua rt mengingatkan kerja bakti pembersihan selokan hari minggu jam tujuh pagi
+4,SMS-NRM,Ibu sudah titip kunci rumah di warung sebelah kalau kamu pulang kuliah lebih awal
+5,SMS-NRM,Besok jangan lupa bawa kabel lan dan laptop untuk ujian praktik konfigurasi router
+6,SMS-NRM,Tagihan air pdam bulan ini sudah dibayar lewat loket koperasi tadi siang
+7,SMS-NRM,Terima kasih sudah mengembalikan buku referensi algoritma ke meja perpustakaan
+8,SMS-NRM,Rapat kelompok tugas akhir dimulai habis salat asar di kantin fakultas teknik
+9,SMS-NRM,Paket buku tulis pesanan adik sudah diterima oleh petugas keamanan gedung
+10,SMS-NRM,Nanti sore kita latihan presentasi seminar proposal di ruang diskusi lantai tiga
+11,SMS-NRM,Jadwal posyandu balita kelurahan bulan depan tetap diadakan tanggal lima pagi
+12,SMS-NRM,Tolong cek koneksi printer ruang administrasi karena antrean cetak dokumen tertahan
+13,SMS-PRM,Diskon lima puluh persen paket data internet malam khusus pelanggan prabayar sampai akhir pekan
+14,SMS-PRM,Promo beli dua gratis satu minuman kopi susu gula aren di gerai cabang kampus hari ini
+15,SMS-PRM,Tukarkan poin belanja minimarket anda dengan potongan harga minyak goreng dua liter
+16,SMS-PRM,Paket kuota belajar tiga puluh gigabyte mulai lima belas ribu rupiah aktif tiga puluh hari
+17,SMS-PRM,Gratis ongkos kirim seluruh pesanan makanan ringan di aplikasi pesan antar khusus pengguna baru
+18,SMS-PRM,Potongan harga langganan internet rumah fiber optik untuk pendaftaran sebelum akhir bulan
+19,SMS-PRM,Dapatkan bonus pulsa sepuluh ribu setiap isi ulang minimal lima puluh ribu di gerai resmi
+20,SMS-PRM,Harga spesial paket hemat ayam goreng dan teh manis berlaku setiap senin sampai rabu
+21,SMS-PRM,Penawaran terbatas diskon sepatu olahraga dan tas ransel kampus hingga tiga puluh persen
+22,SMS-PRM,Aktifkan paket telepon sepuasnya ke sesama operator hanya lima ribu rupiah per minggu
+23,SMS-PRM,Voucher belanja kebutuhan dapur dua puluh ribu rupiah untuk transaksi menggunakan dompet digital
+24,SMS-PRM,Promo akhir bulan cuci gudang perlengkapan komputer keyboard dan mouse bergaransi toko
+25,SMS-PNP,Selamat nomor anda terpilih memenangkan hadiah undian seratus juta klik tautan klaim hadiah segera
+26,SMS-PNP,Akun rekening bank anda dibekukan sementara segera masukkan kode otp dan pin pada tautan verifikasi ini
+27,SMS-PNP,Pinjaman tunai cair lima menit tanpa syarat ktp cukup klik link pendaftaran cepat berikut
+28,SMS-PNP,Peringatan perubahan tarif transfer bank seratus lima puluh ribu per bulan konfirmasi batal di tautan resmi
+29,SMS-PNP,Undangan pernikahan digital format file apk silakan pasang aplikasi untuk melihat lokasi acara
+30,SMS-PNP,Selamat anda mendapatkan bantuan tunai langsung cair hari ini kirim nomor kartu dan kode rahasia
+31,SMS-PNP,Tagihan pajak kendaraan anda menunggak buka berkas lampiran apk berikut agar tidak diblokir
+32,SMS-PNP,Dana kaget tujuh puluh lima juta siap ditransfer ke rekening anda konfirmasi biaya admin sekarang
+33,SMS-PNP,Pemberitahuan paket tertahan di gudang ekspedisi unduh file resi apk untuk melacak pengiriman
+34,SMS-PNP,Pinjaman online bunga nol persen langsung masuk saldo tanpa survei hubungi nomor hadiah ini
+35,SMS-PNP,Verifikasi ulang data m-banking anda sebelum tengah malam dengan mengisi username password dan kode otp
+36,SMS-PNP,Hadiah resmi gebyar poin operator jatuh ke nomor anda klaim pencairan dana lewat tautan singkat ini
