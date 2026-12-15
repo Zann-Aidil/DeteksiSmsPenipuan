@@ -4,6 +4,7 @@ import unittest
 
 from src.latih_model_sms import latih_dan_bandingkan_model, muat_dataset_sms, prediksi_pesan_baru
 from src.pola_label_sms import bersihkan_teks_sms, terjemahkan_kode_label
+from src.prediksi_cli import jalankan_prediksi_teks
 
 AKAR = Path(__file__).resolve().parents[1]
 CSV_SAMPEL = AKAR / "data" / "sampel_pesan_sms.csv"
@@ -37,3 +38,7 @@ class TestLatihDeteksiSms(unittest.TestCase):
             pred = prediksi_pesan_baru(hasil["pipeline"], contoh)
             self.assertEqual(pred[0]["prediksi_kelas"], "penipuan")
             self.assertEqual(pred[1]["prediksi_kelas"], "normal")
+
+    def test_prediksi_langsung_lewat_fungsi_cli(self) -> None:
+        hasil = jalankan_prediksi_teks("Diskon paket kuota belajar tiga puluh gigabyte khusus pelanggan baru", CSV_SAMPEL)
+        self.assertEqual(hasil["prediksi_kelas"], "promosi")
